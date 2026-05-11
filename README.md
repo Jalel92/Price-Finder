@@ -57,7 +57,7 @@ Le système permet à un utilisateur de rechercher un produit depuis une landing
 ```text
 .
 ├── scenarios/
-│   └── pricefinder-blueprint.json
-├── docs/
-│   └── workflow-explanation.md
+│   └── blueprint.json
+├── html/
+│   └── index.html
 └── README.md
